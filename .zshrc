@@ -1,12 +1,12 @@
 ### PATH SETUP
-export PATH="/opt/homebrew/opt/python@3.11/libexec/bin:$PATH"
+export PATH="/opt/homebrew/bin:/opt/homebrew/sbin:$PATH"
 export PATH="/opt/homebrew/opt/openssl@3/bin:$PATH"
 export PATH="/Library/TeX/texbin:$PATH"
 export PATH="/usr/local/go/bin:$PATH"
 export PATH="$PATH:$HOME/.local/bin:$HOME/.local/scripts"
 
 # PKG config path for openssl
-export PKG_CONFIG_PATH="-L/opt/homebrew/opt/openssl@3/lib/pkgconfig"
+# export PKG_CONFIG_PATH="-L/opt/homebrew/opt/openssl@3/lib/pkgconfig"
 
 ### ENV FLAGS
 export CURL_SSL_BACKEND="secure-transport"
@@ -75,6 +75,3 @@ else
 fi
 unset __conda_setup
 # <<< conda initialize <<<
-
-# Added by Antigravity
-export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
